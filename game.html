@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exploración de la Fuente de Herón</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <header class="page-header">
+        <a class="back-link" href="index.html">← Volver al inicio</a>
+        <p class="eyebrow">Exploración interactiva</p>
+        <h1>Cómo funciona la fuente de Herón</h1>
+        <p class="page-header__text">
+          Observa cada etapa y supera el reto para comprender el mecanismo con claridad.
+        </p>
+      </header>
+
+      <section class="explanation-grid">
+        <article class="card card--explanation">
+          <h2>El principio</h2>
+          <p>
+            La fuente de Herón funciona gracias a la combinación de gravedad, presión del aire y un diseño de tubos que permite que el agua suba de forma fluida (presion atmosferica).
+          </p>
+          <ul class="steps">
+            <li><strong>1.</strong> El agua desciende desde un depósito superior.</li>
+            <li><strong>2.</strong> Ese movimiento comprime el aire en la cámara inferior.</li>
+            <li><strong>3.</strong> La presión empuja el agua hacia arriba por otro tubo.</li>
+            <li><strong>4.</strong> El chorro aparece y el ciclo se despliega con delicadeza y fluidez.</li>
+          </ul>
+        </article>
+
+        <article class="card card--game">
+          <h2>Mini reto</h2>
+          <p id="question-text" class="question-text"></p>
+          <div id="choices" class="choices" role="list"></div>
+          <div id="feedback" class="feedback" aria-live="polite"></div>
+          <div class="progress-row">
+            <div class="progress-bar" aria-hidden="true">
+              <span id="progress-fill"></span>
+            </div>
+            <span id="progress-text">0/3</span>
+          </div>
+          <div class="game-actions">
+            <button id="next-button" class="button button--primary is-hidden">Siguiente reto</button>
+            <button id="restart-button" class="button button--ghost is-hidden">Volver a jugar</button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
